@@ -1,0 +1,7 @@
+{
+  "devDependencies": {
+    "@project-serum/anchor": "^0.26.0",
+    "@types/mocha": "^10.0.10",
+    "chai": "^5.2.0"
+  }
+}
